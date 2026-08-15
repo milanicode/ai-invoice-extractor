@@ -10,7 +10,7 @@ Example layout:
 
 ```
 incoming/
-├── Example_Invoices/   # portfolio samples
+├── Example_Invoices/   # demo samples
 ├── 2026-06/
 │   ├── nf-001.pdf
 │   ├── cupom.jpg
@@ -20,3 +20,5 @@ incoming/
 ```
 
 Supported: **PDF**, **PNG**, **JPG/JPEG**, **WEBP** (one level — not recursive).
+
+Automated intake from `ai-finance-inbox` writes to `incoming/inbox/` and runs without `--fresh`.
