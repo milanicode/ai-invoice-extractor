@@ -1,6 +1,6 @@
 # ai-invoice-extractor
 
-**Project #1** of the AI portfolio: invoices (PDF / JPEG / PNG) → LLM → Excel.
+Invoices (PDF / JPEG / PNG) → LLM → Excel.
 
 Replaces manual data entry / brittle RPA with a lightweight Python script, 100% OSS.
 
