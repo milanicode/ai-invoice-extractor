@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Invoice PDF/JPEG/PNG → LLM extraction → Excel (single file or whole folder)."""
+"""Invoice PDF/JPEG/PNG/WEBP → LLM extraction → Excel (single file or whole folder)."""
 
 import argparse
 import sys
@@ -61,7 +61,7 @@ def process_inputs(paths: list[Path], output: Path, *, fresh: bool = False) -> i
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Extract invoice data from PDF/JPEG/PNG files or a whole folder into Excel."
+        description="Extract invoice data from PDF/JPEG/PNG/WEBP files or a whole folder into Excel."
     )
     parser.add_argument(
         "path",
