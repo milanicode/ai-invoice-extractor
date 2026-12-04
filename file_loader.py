@@ -1,4 +1,4 @@
-"""Discover and load invoice files (PDF, JPEG, PNG)."""
+"""Discover and load invoice files (PDF, JPEG, PNG, WEBP)."""
 
 from pathlib import Path
 
