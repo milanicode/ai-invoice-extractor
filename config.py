@@ -14,7 +14,7 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite")
 
 OLLAMA_HOST = os.getenv("OLLAMA_HOST", "").strip().rstrip("/")
-OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "llama3.2")
+OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "llava")
 
 # Treat PDF as scanned when embedded text is shorter than this
 MIN_TEXT_CHARS = int(os.getenv("MIN_TEXT_CHARS", "40"))
